@@ -1,0 +1,28 @@
+{
+  "workspace": {
+    "name": "qwen-platform-workspace",
+    "version": "1.0.0",
+    "products_directory": "../PRODUCTS",
+    "methodology_directory": "../methodology",
+    "upstream_directory": "../UPSTREAM"
+  },
+  "validation": {
+    "document_protocol": "../methodology/protocols/Document_Validation_Protocol.md",
+    "methodology_protocol": "../methodology/protocols/Methodology_Validation_Protocol.md",
+    "framework_creation_protocol": "../methodology/protocols/Methodology_Framework_Creation_Protocol.md"
+  },
+  "templates": {
+    "default_methodology": "methodology-general",
+    "supported_methodologies": [
+      "methodology-general",
+      "methodology-utcp"
+    ]
+  },
+  "tools": {
+    "create_product": "./tools/create-product.js",
+    "validate_product": "./tools/validate-product.js",
+    "list_products": "./tools/list-products.js",
+    "validate_documents": "./tools/validate-documents.js",
+    "sync_upstream": "./tools/sync-upstream.js"
+  }
+}

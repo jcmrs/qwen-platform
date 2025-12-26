@@ -1,0 +1,14 @@
+{
+  "workspace": {
+    "name": "qwen-platform-workspace",
+    "version": "1.0.0",
+    "created": "2025-12-26",
+    "description": "Workspace for managing products with different methodology frameworks"
+  },
+  "schema_version": "1.0.0",
+  "products": [],
+  "supported_methodologies": [
+    "methodology-general",
+    "methodology-utcp"
+  ]
+}
